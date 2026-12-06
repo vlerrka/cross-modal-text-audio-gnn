@@ -1,0 +1,72 @@
+================================================================================
+ТЕКСТ #11 | Эмоция: calm | Жанры: ambient,classical | VA=(0.47, 0.27)
+Фрагмент: `` She runs from me now. I think she's almost as afraid of me as I am of her'' Grayman relented. He had found himself at the most peculiar bus stop again. It was rusted and hidden away on a forgotten road, in a town that wept every night. `` I think she hates me, and it's all my fault. You see I was a fisherman once.'' Grayman sighed and ...
+  1. Vince Guaraldi — «Sally’s Blues» (cos=0.763, piano, calm, V=0.57, E=0.37, 144 BPM) [emotion='calm']
+  2. Vince Guaraldi Trio — «What Child Is This» (cos=0.734, jazz, sad, V=0.47, E=0.30, 85 BPM) [2-слойный Message Passing (VA)]
+  3. Pyotr Ilyich Tchaikovsky;phil Blech Wien;Anton Mittermayr — «Der Nussknacker, Op. 71: Marsch der Zinnsoldaten» (cos=0.732, classical, calm, V=0.58, E=0.31, 135 BPM) [emotion='calm' + genre=['classical']]
+================================================================================
+ТЕКСТ #21 | Эмоция: calm | Жанры: chill,ambient | VA=(0.58, 0.35)
+Фрагмент: *Ostion shalt be thy name. * And thus, Ostion took its first breath. Each and every one of the hundreds of people who had gathered around the massive metal beast was able to hear as the infinite ammount of gears and chains chirred inside the ship, shifting and rotating for the first time. The Arene'ki were mysterious and intriguing beings...
+  1. itssvd;Shiloh Dynasty — «Losing Interest» (cos=0.839, chill, calm, V=0.51, E=0.35, 112 BPM) [emotion='calm' + genre=['chill']]
+  2. Nohidea — «sincerely, yours» (cos=0.826, chill, calm, V=0.62, E=0.40, 81 BPM) [emotion='calm' + genre=['chill']]
+  3. Paul Kalkbrenner;Fritz Kalkbrenner — «Sky and Sand» (cos=0.800, electronic, calm, V=0.53, E=0.33, 127 BPM) [emotion='calm']
+================================================================================
+ТЕКСТ #0 | Эмоция: sad | Жанры: ambient,classical | VA=(0.25, 0.57)
+Фрагмент: It was a warm summer day and I was out for a stroll. I saw them on the other side, walking down the sidewalk, two by two. I did n't pay much attention until they passed under the glow of the gaslamp. Never had I seen such an pair of opposites! For the brief time they walked under it, the light illuminated the pair. The man's limbs and hea...
+  1. You'll Never Get to Heaven — «Beyond the Clouds» (cos=0.801, ambient, fearful, V=0.24, E=0.57, 118 BPM) [genre=['ambient']]
+  2. potsu — «lovesick» (cos=0.601, chill, fearful, V=0.18, E=0.58, 79 BPM) [2-слойный Message Passing (VA)]
+  3. Oceanvs Orientalis;Be Svendsen — «Tarlabasi - Be Svendsen Remix» (cos=0.571, electronic, fearful, V=0.22, E=0.60, 114 BPM) [2-слойный Message Passing (VA)]
+================================================================================
+ТЕКСТ #1 | Эмоция: sad | Жанры: ambient,folk | VA=(0.32, 0.34)
+Фрагмент: The more you know the more you realise what you do n't. In one second my ability to think and connect had multiplied... and with it my ability to know what I could never understand. I was at the peak of humanity's mental ability, 4.5 billion years of this planet working towards this spark of intelligence and suddenly I *knew* with abject ...
+  1. Little Symphony — «Owharoa» (cos=0.741, ambient, sad, V=0.31, E=0.32, 80 BPM) [emotion='sad' + genre=['ambient']]
+  2. Antonio Vivaldi;Avi Avital;Venice Baroque Orchestra — «Mandolin Concerto in C Major, RV 425: III. Allegro» (cos=0.729, classical, sad, V=0.29, E=0.37, 148 BPM) [emotion='sad']
+  3. Yusei — «I don't see nobody but you» (cos=0.721, chill, sad, V=0.33, E=0.35, 107 BPM) [emotion='sad']
+================================================================================
+ТЕКСТ #5 | Эмоция: fearful | Жанры: ambient,classical | VA=(0.18, 0.61)
+Фрагмент: Salutations. Tomorrow is too far. Today is burdened with trauma. Yesterday created scars. ________________________ You have brains on your boots. He has a bullet in his head. In your mind you were justified. *'' If I had n't, I'd be dead''. * You are on your own. And you know what you've done. You are not wounded, but there is blood on yo...
+  1. Oceanvs Orientalis;Be Svendsen — «Tarlabasi - Be Svendsen Remix» (cos=0.831, electronic, fearful, V=0.22, E=0.60, 114 BPM) [emotion='fearful']
+  2. Hrag Mikkel;Hobta — «Tab Leh - Hobta Remix» (cos=0.820, electronic, fearful, V=0.19, E=0.60, 114 BPM) [emotion='fearful']
+  3. Jan Blomqvist;The Bianca Story — «Dancing People Are Never Wrong» (cos=0.758, electronic, fearful, V=0.17, E=0.55, 122 BPM) [emotion='fearful']
+================================================================================
+ТЕКСТ #19 | Эмоция: fearful | Жанры: ambient,classical | VA=(0.29, 0.52)
+Фрагмент: Going to really stretch this prompt, so bear with me. *** The jury filed into the courtroom. It had been silent up until that point, and remained near silent still; the only sound being made was now the sound of the men's shoes and the women's heels clacking on the hardwood floor. They each seated themselves except for one man, a man wear...
+  1. NTO — «Alter Ego» (cos=0.765, electronic, fearful, V=0.27, E=0.53, 123 BPM) [emotion='fearful']
+  2. Hashir — «Down» (cos=0.662, chill, fearful, V=0.27, E=0.52, 69 BPM) [emotion='fearful']
+  3. TOOL — «Right In Two» (cos=0.603, metal, fearful, V=0.25, E=0.57, 118 BPM) [emotion='fearful']
+================================================================================
+ТЕКСТ #663 | Эмоция: epic | Жанры: electronic,chill | VA=(0.55, 0.70)
+Фрагмент: The nearly comical gasp that came from everyone on the plane was almost like the cheesy soundtrack that accompanies 90s sitcoms. It could have been funny had I not gasped in horror along with everyone else. The familiar notification icon lit up in the lower corner of my vision. ACHIEVEMENT UNLOCKED: The Final Countdown My heart skipped a ...
+  1. Bhimsen Joshi — «Tirtha Vithal Kshetra Vithal» (cos=0.756, classical, epic, V=0.56, E=0.69, 96 BPM) [emotion='epic']
+  2. Rata Blanca — «Sólo Para Amarte» (cos=0.737, metal, epic, V=0.54, E=0.63, 92 BPM) [emotion='epic']
+  3. Peces Raros — «Insuficiente» (cos=0.734, electronic, epic, V=0.56, E=0.77, 122 BPM) [emotion='epic' + genre=['electronic']]
+================================================================================
+ТЕКСТ #715 | Эмоция: epic | Жанры: classical,ambient | VA=(0.68, 0.78)
+Фрагмент: And so the days and nights become one as we seek to dig deeper, forever falling. We descend into the earth as we descend into our spirits; forever searching for our inner flame that the surface world so desperately sought to quell. Not to mention we have these totally kick ass pet moles, seriously, they are so fricken' tight! Sometimes th...
+  1. Bhimsen Joshi — «Tirtha Vithal Kshetra Vithal» (cos=0.819, classical, epic, V=0.56, E=0.69, 96 BPM) [emotion='epic' + genre=['classical']]
+  2. Peces Raros — «Insuficiente» (cos=0.790, electronic, epic, V=0.56, E=0.77, 122 BPM) [emotion='epic']
+  3. Booka Shade — «Mandarine Girl» (cos=0.783, electronic, epic, V=0.52, E=0.69, 128 BPM) [emotion='epic']
+================================================================================
+ТЕКСТ #4 | Эмоция: joyful | Жанры: ambient,chill | VA=(0.72, 0.59)
+Фрагмент: Tugtug was Declan's favorite toy. Daddy gave him Tugtug for his fourth birthday. Daddy liked boats too. He had his own Tugtug, but his was much bigger. One day, daddy took mommy and Declan on a ride in his boat. Tugtug came along too. Tugtug went everywhere with Declan. Tugtug loved the feel of the ocean splashing him. `` This must be wha...
+  1. Salim–Sulaiman — «Tujh Mein Rab Dikhta Hai» (cos=0.839, folk, joyful, V=0.65, E=0.64, 76 BPM) [emotion='joyful']
+  2. Angus & Julia Stone — «Chateau» (cos=0.826, folk, epic, V=0.58, E=0.59, 130 BPM) [2-слойный Message Passing (VA)]
+  3. Aphex Twin — «Alberto Balsalm» (cos=0.819, electronic, epic, V=0.57, E=0.60, 94 BPM) [2-слойный Message Passing (VA)]
+================================================================================
+ТЕКСТ #17 | Эмоция: joyful | Жанры: rock,electronic | VA=(0.70, 0.69)
+Фрагмент: I'm not sure how I got to this place. Such a lowly place to be. Wet, cold, surrounded by my peers in a place that did n't feel like home. We were all together once. We were all warm and dry. We all had a feeling of greatness in our future but it was a feeling that was silently shared between us. Many days would go by and our group would g...
+  1. Salim–Sulaiman — «Tujh Mein Rab Dikhta Hai» (cos=0.802, folk, joyful, V=0.65, E=0.64, 76 BPM) [emotion='joyful']
+  2. Tulus — «Pembuka - Live» (cos=0.791, jazz, joyful, V=0.65, E=0.60, 102 BPM) [emotion='joyful']
+  3. Aphex Twin — «Fingerbib» (cos=0.783, ambient, joyful, V=0.79, E=0.56, 132 BPM) [emotion='joyful']
+================================================================================
+ТЕКСТ #12 | Эмоция: angry | Жанры: ambient,classical | VA=(0.19, 0.67)
+Фрагмент: She had to escape. She had to run, to hide, to get away, far away, to flee. Her pursuer, he would show no mercy. She had to get away from him. If she did n't, she would surely die. And from what she had seen that... that monster do... he would make it long and make it hurt. She had one goal on her mind: survival. She took a deep breath an...
+  1. Stephan Bodzin;Mathew Jonson — «Tron - Mathew Jonson's Vca Dub» (cos=0.866, electronic, fearful, V=0.17, E=0.66, 124 BPM) [2-слойный Message Passing (VA)]
+  2. 8Kays;Diana Miro;Jerome Isma-Ae — «Inside - Jerome Isma-Ae Remix» (cos=0.860, electronic, fearful, V=0.13, E=0.67, 124 BPM) [2-слойный Message Passing (VA)]
+  3. French 79 — «Hometown» (cos=0.857, electronic, fearful, V=0.18, E=0.71, 118 BPM) [2-слойный Message Passing (VA)]
+================================================================================
+ТЕКСТ #15 | Эмоция: angry | Жанры: ambient,classical | VA=(0.17, 0.81)
+Фрагмент: `` You've got to be kidding me!'' Bruce knelt down and lifted the scrawny pile of purple, as Don Falcon's crew drew near. He started running down the alleyway when a black Rolls Royce turns into the opening. `` Dammit!'' Bruce cursed through his teeth. `` Too late.'' The doors on the Royce burst open as three, rather rotund, gangster pile...
+  1. Bicep — «Atlas» (cos=0.916, ambient, fearful, V=0.13, E=0.79, 129 BPM) [genre=['ambient']]
+  2. CRASPORE — «Flashbacks» (cos=0.852, electronic, fearful, V=0.23, E=0.82, 80 BPM) [2-слойный Message Passing (VA)]
+  3. DJ Shadow;Machinedrum — «Six Days - Machinedrum Remix» (cos=0.824, electronic, fearful, V=0.22, E=0.76, 167 BPM) [2-слойный Message Passing (VA)]

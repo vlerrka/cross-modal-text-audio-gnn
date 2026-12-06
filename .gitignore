@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данные, веса и кэш (не храним тяжёлые файлы в Git)
+data/raw/
+data/processed/
+*.pt
+*.pth
+*.parquet
+*.csv
+!results/*.csv
+
+# Результаты можно выборочно сохранять, но временные логи игнорируем
+results/checkpoints/
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

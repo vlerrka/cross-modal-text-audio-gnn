@@ -1,0 +1,45 @@
+================================================================================
+ТЕКСТ #5 | Эмоция: fearful | Жанры: ambient,classical
+VA текста: (Valence=0.18, Arousal=0.61)
+Фрагмент: Salutations. Tomorrow is too far. Today is burdened with trauma. Yesterday created scars. ________________________ You have brains on your boots. He has a bullet in his head. In your mind you were justified. *'' If I had n't, I'd be dead''. * You are on your own. And you know what you've done. You are not wounded, but there is blood on your gun. ______ You look up and down stre...
+
+Топ-3 рекомендованных саундтрека:
+  1. Oceanvs Orientalis;Be Svendsen — «Tarlabasi - Be Svendsen Remix» (cos_sim=0.831)
+     Жанр: electronic | Эмоция: fearful | V=0.22, E=0.60, Tempo=114 BPM
+     Путь в графе: общий узел emotion='fearful'
+  2. Hrag Mikkel;Hobta — «Tab Leh - Hobta Remix» (cos_sim=0.820)
+     Жанр: electronic | Эмоция: fearful | V=0.19, E=0.60, Tempo=114 BPM
+     Путь в графе: общий узел emotion='fearful'
+  3. Jan Blomqvist;The Bianca Story — «Dancing People Are Never Wrong» (cos_sim=0.758)
+     Жанр: electronic | Эмоция: fearful | V=0.17, E=0.55, Tempo=122 BPM
+     Путь в графе: общий узел emotion='fearful'
+================================================================================
+ТЕКСТ #0 | Эмоция: sad | Жанры: ambient,classical
+VA текста: (Valence=0.25, Arousal=0.57)
+Фрагмент: It was a warm summer day and I was out for a stroll. I saw them on the other side, walking down the sidewalk, two by two. I did n't pay much attention until they passed under the glow of the gaslamp. Never had I seen such an pair of opposites! For the brief time they walked under it, the light illuminated the pair. The man's limbs and head were covered in scars! What I had mist...
+
+Топ-3 рекомендованных саундтрека:
+  1. You'll Never Get to Heaven — «Beyond the Clouds» (cos_sim=0.801)
+     Жанр: ambient | Эмоция: fearful | V=0.24, E=0.57, Tempo=118 BPM
+     Путь в графе: общий узел genre=['ambient']
+  2. potsu — «lovesick» (cos_sim=0.601)
+     Жанр: chill | Эмоция: fearful | V=0.18, E=0.58, Tempo=79 BPM
+     Путь в графе: латентное сближение через 2-слойный Message Passing в VA-пространстве
+  3. Oceanvs Orientalis;Be Svendsen — «Tarlabasi - Be Svendsen Remix» (cos_sim=0.571)
+     Жанр: electronic | Эмоция: fearful | V=0.22, E=0.60, Tempo=114 BPM
+     Путь в графе: латентное сближение через 2-слойный Message Passing в VA-пространстве
+================================================================================
+ТЕКСТ #663 | Эмоция: epic | Жанры: electronic,chill
+VA текста: (Valence=0.55, Arousal=0.70)
+Фрагмент: The nearly comical gasp that came from everyone on the plane was almost like the cheesy soundtrack that accompanies 90s sitcoms. It could have been funny had I not gasped in horror along with everyone else. The familiar notification icon lit up in the lower corner of my vision. ACHIEVEMENT UNLOCKED: The Final Countdown My heart skipped a beat. Suddenly highlights from my life w...
+
+Топ-3 рекомендованных саундтрека:
+  1. Bhimsen Joshi — «Tirtha Vithal Kshetra Vithal» (cos_sim=0.756)
+     Жанр: classical | Эмоция: epic | V=0.56, E=0.69, Tempo=96 BPM
+     Путь в графе: общий узел emotion='epic'
+  2. Rata Blanca — «Sólo Para Amarte» (cos_sim=0.737)
+     Жанр: metal | Эмоция: epic | V=0.54, E=0.63, Tempo=92 BPM
+     Путь в графе: общий узел emotion='epic'
+  3. Peces Raros — «Insuficiente» (cos_sim=0.734)
+     Жанр: electronic | Эмоция: epic | V=0.56, E=0.77, Tempo=122 BPM
+     Путь в графе: общий узел emotion='epic' + общий узел genre=['electronic']
